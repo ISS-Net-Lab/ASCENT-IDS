@@ -1,0 +1,4 @@
+method,updated_params,adapt_time_s,adapt_time_std,peak_mem_MB
+ANIL (head only),2561,0.3031,0.3369,105.9
+MAML (encoder+head),4235521,0.4648,0.0825,263.2
+RFS (LogReg refit),2570,0.0745,0.0238,

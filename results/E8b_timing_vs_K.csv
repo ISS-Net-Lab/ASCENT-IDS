@@ -1,0 +1,16 @@
+method,K,n_novel,steps,adapt_time_s,adapt_time_std,time_per_novel_class_s,peak_mem_MB
+ANIL (head only),1,10,30,0.1777,0.0069,0.01777,97.6
+MAML (encoder+head),1,10,30,0.3735,0.0082,0.03735,148.2
+RFS (LogReg refit),1,10,30,0.0148,0.0003,0.00148,
+ANIL (head only),5,10,30,0.1859,0.0035,0.01859,101.3
+MAML (encoder+head),5,10,30,0.4497,0.0683,0.04497,201.2
+RFS (LogReg refit),5,10,30,0.0341,0.0003,0.00341,
+ANIL (head only),10,10,30,0.1772,0.0242,0.01772,105.9
+MAML (encoder+head),10,10,30,0.3823,0.0038,0.03823,263.2
+RFS (LogReg refit),10,10,30,0.0594,0.0003,0.00594,
+ANIL (head only),15,10,30,0.1762,0.0093,0.01762,110.5
+MAML (encoder+head),15,10,30,0.4326,0.0549,0.04326,328.5
+RFS (LogReg refit),15,10,30,0.0771,0.0004,0.00771,
+ANIL (head only),20,10,30,0.1833,0.0178,0.01833,115.1
+MAML (encoder+head),20,10,30,0.3967,0.042,0.03967,396.2
+RFS (LogReg refit),20,10,30,0.0945,0.0008,0.00945,

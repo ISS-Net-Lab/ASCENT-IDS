@@ -1,0 +1,17 @@
+exp_tag,experiment,seed,base_f1_before,base_f1_after,retention_pct,drop
+BaseRetention | Exp3,CIC_to_TON,27,0.9347,0.9032,96.6,0.0316
+BaseRetention | Exp3,TON_to_CIC,27,0.9452,0.9243,97.8,0.0208
+BaseRetention | Exp3,CIC_to_TON,42,0.9417,0.922,97.9,0.0197
+BaseRetention | Exp3,TON_to_CIC,42,0.9352,0.8787,93.9,0.0566
+BaseRetention | Exp3,CIC_to_TON,123,0.9325,0.9083,97.4,0.0242
+BaseRetention | Exp3,TON_to_CIC,123,0.9379,0.8809,93.9,0.057
+BaseRetention | Exp3,CIC_to_TON,2024,0.9406,0.9064,96.4,0.0342
+BaseRetention | Exp3,TON_to_CIC,2024,0.9155,0.8461,92.4,0.0694
+BaseRetention | Exp3,CIC_to_TON,7,0.9491,0.9211,97.0,0.028
+BaseRetention | Exp3,TON_to_CIC,7,0.9417,0.8662,92.0,0.0754
+BaseRetention | Exp3,CIC_to_TON,2025,0.9386,0.9092,96.9,0.0294
+BaseRetention | Exp3,TON_to_CIC,2025,0.9392,0.8899,94.8,0.0492
+BaseRetention | Exp3,CIC_to_TON,88,0.9273,0.9009,97.1,0.0265
+BaseRetention | Exp3,TON_to_CIC,88,0.9404,0.8888,94.5,0.0517
+BaseRetention | Exp3,CIC_to_TON,314,0.9378,0.9146,97.5,0.0232
+BaseRetention | Exp3,TON_to_CIC,314,0.9261,0.8805,95.1,0.0456

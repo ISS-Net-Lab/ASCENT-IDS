@@ -1,0 +1,5 @@
+direction,comparison,n_seeds,ANIL_mean,MAML_mean,mean_diff,t_p,wilcoxon_p,sig_0.05,RFS_mean
+CIC_to_TON,ANIL vs MAML,8,0.8794,0.7955,0.0839,0.0003,0.0078,YES,
+CIC_to_TON,ANIL vs RFS,8,0.8794,,0.2642,0.0,0.0078,YES,0.6152
+TON_to_CIC,ANIL vs MAML,8,0.8788,0.8173,0.0615,0.0,0.0078,YES,
+TON_to_CIC,ANIL vs RFS,8,0.8788,,0.1141,0.0013,0.0156,YES,0.7646

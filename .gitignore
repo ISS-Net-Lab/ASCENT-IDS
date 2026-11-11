@@ -1,0 +1,21 @@
+# Datasets / large arrays (never commit)
+*.npy
+*.npz
+*.parquet
+_MERGED_ALL_NPY/
+testbed/
+
+# Saved models / checkpoints (store on lab cluster, not git)
+*.pt
+*.pth
+*.ckpt
+
+# Big binaries
+*.pptx
+*.pdf
+
+# Python / Jupyter cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+desktop.ini
