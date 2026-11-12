@@ -39,4 +39,30 @@ Seeds: `[27, 42, 123, 2024, 7, 2025, 88, 314]`. K-shot: 10. Pre-train epochs: 50
 The notebooks were run on the lab GPU cluster; dataset paths must be updated to wherever the NetFlow data lives. The `make_*.py` scripts regenerate every figure in `figures/` from the CSVs in `results/`.
 
 ## Saved models
-Trained ASCENT-IDS checkpoints (frozen encoder + adapted heads) are stored on the lab cluster, **not** in this repo. See the lab storage / contact the author to obtain them.
+Trained checkpoints are **not** committed to the git tree (size). Get them from either:
+- **GitHub Release** → [`ascent_ckpt.zip`](../../releases) (tag `v1.0-models`), or
+- **Lab cluster (Ceph)**: `/ceph/work/ISS_Net_Lab/pretrained_models/yuzuka/ascent_ckpt/`
+
+Both contain the same files:
+
+```
+/ceph/work/ISS_Net_Lab/pretrained_models/yuzuka/ascent_ckpt/
+    <direction>/seed_<s>/
+        encoder.pt     # frozen TabTransformer backbone (the reusable part)
+        head.pt        # cosine classifier head
+        classes.json   # class_order / meta(base) / novel / enc_dim
+```
+`<direction>` is `CIC_to_TON` or `TON_to_CIC`; `<s>` is one of the 8 seeds. Each `encoder.pt`
+is a plain PyTorch `state_dict` for `TabTransformerEncoder` (see `notebooks/` / `scripts/` for the
+class definition). Typical reuse — load the frozen encoder, then fit a fresh cosine head on your own
+few-shot classes:
+
+```python
+import torch, json
+from <your_module> import TabTransformerEncoder   # class is defined in the notebooks/scripts
+enc = TabTransformerEncoder()
+enc.load_state_dict(torch.load("encoder.pt", map_location="cpu"))
+enc.eval()                                         # frozen backbone
+meta = json.load(open("classes.json"))             # enc_dim, class_order, ...
+```
+
